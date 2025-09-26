@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "https://www.appsheet.com/start/d7e5c56d-fd99-4a02-a81e-dd187ca50447",
+      "permanent": true
+    }
+  ]
+}
